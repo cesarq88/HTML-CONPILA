@@ -612,6 +612,7 @@ a {
 .search-bar input {
     padding: 1rem 0.5rem;
     background-color: var(--cp-black);
+    color: var(--cp-white);
     border: solid 0.1rem var(--cp-green);
     border-radius: 0.5rem;
     width: 100%;
