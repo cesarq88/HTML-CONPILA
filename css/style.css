@@ -474,10 +474,12 @@ a {
 }
 
 .following-list {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(2,18rem);
+    gap: 2rem;
     justify-content: center;
-    align-items: center;
+    justify-items: center;
+    
 }
 
 /*REVISAR ESTA PARTE*/
@@ -833,9 +835,15 @@ a {
     }
 
     .following-list {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
+
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(12rem, 14rem));
+        max-width: 100%;
+        width: 100%;
+        gap: 2rem;
+        width: 100%;
+        
+        
         justify-content: center;
         align-items: center;
     }
