@@ -475,11 +475,11 @@ a {
 
 .following-list {
     display: grid;
-    grid-template-columns: repeat(2,18rem);
-    gap: 2rem;
+    grid-template-columns: repeat(2, 50%);
+    gap: 1rem;
     justify-content: center;
     justify-items: center;
-    
+    margin-top: 1rem;
 }
 
 /*REVISAR ESTA PARTE*/
@@ -490,9 +490,8 @@ a {
     flex-wrap: nowrap;
     align-items: center;
     justify-content: center;
-    margin: 1rem;
-    width: 100%;
-    max-width: 18rem;
+    margin: 0.5rem 1rem;
+    width: 18rem;
 }
 
 /*REVISAR ESTA PARTE*/
@@ -619,6 +618,7 @@ a {
 .search-bar input {
     padding: 1rem 0.5rem;
     background-color: var(--cp-black);
+    color: var(--cp-white);
     border: solid 0.1rem var(--cp-green);
     border-radius: 0.5rem;
     width: 100%;
@@ -711,9 +711,6 @@ a {
   
 }
 
-
-
-
 @media (min-width: 768px) {
 
     .own-container {
@@ -752,6 +749,7 @@ a {
         position: unset;
         margin-top: 6rem;
         border-top: none;
+        max-width: 13rem;
     }
 
     .nav-bar-list {
@@ -796,7 +794,7 @@ a {
             "header header"
             "navbar main";
             
-        grid-template-columns: 1fr 3fr;
+        grid-template-columns: 1fr 5fr;
         grid-template-rows: auto 1fr;
         min-height: 100vh;
         max-width: 100%;
@@ -814,7 +812,7 @@ a {
         grid-template-areas: 
             "user-info followers"
             "user-posts followers";
-        grid-template-columns: 2fr 1fr;
+        grid-template-columns: 3fr 1fr;
     }
 
     #hidden-new-post {
@@ -840,10 +838,9 @@ a {
 
     .following-list {
 
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(12rem, 14rem));
-        max-width: 100%;
-        width: 100%;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
         gap: 2rem;
         width: 100%;
         
@@ -954,6 +951,13 @@ a {
 
 }
 
+@media (min-width: 828px) {
+
+        .nav-bar {
+
+        max-width: auto;
+    }
+}
     
     /* ==========================================================================
    MODAL STYLES
