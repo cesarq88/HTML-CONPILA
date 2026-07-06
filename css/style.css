@@ -754,6 +754,8 @@ a {
     .nav-bar li {
         display: flex;
         width: 100%;
+        border-radius: 0.5rem;
+        padding: 0.5rem 0.5rem 0.5rem 1rem;
     }
 
     .nav-bar li > a, .nav-bar li > button {
@@ -822,7 +824,7 @@ a {
         transition: all 0.3s ease;
     }
 
-    .followers .new-post:hover {
+    .followers .new-post:hover, .nav-bar li:hover{
         filter: brightness(1.15);
         box-shadow: 0 0 15px rgba(94, 255, 0, 0.6);
         transform: translateY(-2px);
