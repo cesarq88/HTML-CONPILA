@@ -290,6 +290,7 @@ a {
     border-radius: 4px;
     align-self: center;
     justify-self: flex-end;
+    margin-right: 1rem;
 }
 
 .menu-container:hover {
@@ -830,7 +831,7 @@ a {
         transition: all 0.3s ease;
     }
 
-    .followers .new-post:hover, .nav-bar li:hover{
+    .followers .new-post:hover, .nav-bar li:hover, .menu-container.dropdown:hover, .dropdown-item:hover{
         filter: brightness(1.15);
         box-shadow: 0 0 15px rgba(94, 255, 0, 0.6);
         transform: translateY(-2px);
