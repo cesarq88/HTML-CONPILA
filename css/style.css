@@ -473,6 +473,12 @@ a {
     justify-content: flex-end;   
 }
 
+.img-post-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .following-list {
     display: grid;
     grid-template-columns: repeat(2, 50%);
