@@ -814,6 +814,11 @@ a {
             "user-posts followers";
         grid-template-columns: 3fr 1fr;
     }
+    #grid-section-user-posts {
+    grid-area: user-posts;
+    display: flex;
+    flex-direction: column;
+    }
 
     #hidden-new-post {
         display: block;
