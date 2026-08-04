@@ -1,29 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
-    <meta name="keywords" content="ConPila, perfil usuario, profile, comunidad, red social, tecnología, desarrollo de software, programación">
-    <meta name="description" content="Perfil de usuario en ConPila. Descubre las publicaciones,
-     intereses y actividad de los miembros de la comunidad tecnológica más activa.">
 
-     <link rel="icon" href="images/iconoconpila.ico" type="image/x-icon" />
+    <meta
+      name="keywords"
+      content="ConPila, perfil usuario, profile, comunidad, red social, tecnología, desarrollo de software, programación"
+    />
+    <meta
+      name="description"
+      content="Perfil de usuario en ConPila. Descubre las publicaciones,
+     intereses y actividad de los miembros de la comunidad tecnológica más activa."
+    />
 
-  <!--link js modal bootstrap-->
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+    <link rel="icon" href="images/iconoconpila.ico" type="image/x-icon" />
+
+    <!--link js modal bootstrap-->
+    <link rel="stylesheet" href="css/reset.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
     <link rel="stylesheet" href="css/style.css" />
-    <title>Mi perfil - ConPila | Red social para entusiastas de la tecnología</title>
+    <title>
+      Mi perfil - ConPila | Red social para entusiastas de la tecnología
+    </title>
   </head>
 
   <body class="own-container components">
-
     <header class="header" id="grid-header">
       <div></div>
       <div class="header-logo logo">
-        <img src="images/logo_horizontal.png" alt="logo conpila con rayo de color verde" />
+        <img
+          src="images/logo_horizontal.png"
+          alt="logo conpila con rayo de color verde"
+        />
       </div>
       <div class="menu-container dropdown">
         <button
@@ -46,7 +59,11 @@
 
     <main class="container-components" id="grid-main">
       <section class="profile-header" id="grid-section-user-info">
-        <img class="profile-avatar avatar-profile" src="images/avatar 1.jpg" alt="foto de perfil de Eduardo Pérez" />
+        <img
+          class="profile-avatar avatar-profile"
+          src="images/avatar 1.jpg"
+          alt="foto de perfil de Eduardo Pérez"
+        />
         <h1 class="profile-info">Eduardo Pérez</h1>
         <p class="user-bio">
           Desarrollador Full Stack apasionado por construir aplicaciones web
@@ -55,53 +72,335 @@
         </p>
       </section>
       <section class="followers" id="grid-section-followers">
-
-        <button class="new-post" id="hidden-new-post" data-bs-toggle="modal" data-bs-target="#createPostModal">
-        CREAR PUBLICACIÓN
+        <button
+          class="new-post"
+          id="hidden-new-post"
+          data-bs-toggle="modal"
+          data-bs-target="#createPostModal"
+        >
+          CREAR PUBLICACIÓN
         </button>
 
         <ul class="followers-banner">
-            <li>
-              <a class="followers-counter label-followers" href="contacts.html">
-                <span class="number-of-followers">
-                  <i class="fa-solid fa-user"></i>51
-                </span>
-                <span class="label-followers">seguidos</span>
-              </a
-              >
-            </li>
-            <li>
-              <a class="followers-counter" href="contacts.html">
-                <span class="number-of-followers label-followers">
-                  <i class="fa-solid fa-user"></i>42
-                </span>
-                <span class="label-followers">seguidores</span>
-              </a
-              >
-            </li>
+          <li>
+            <a class="followers-counter label-followers" href="contacts.html">
+              <span class="number-of-followers">
+                <i class="fa-solid fa-user"></i>51
+              </span>
+              <span class="label-followers">seguidos</span>
+            </a>
+          </li>
+          <li>
+            <a class="followers-counter" href="contacts.html">
+              <span class="number-of-followers label-followers">
+                <i class="fa-solid fa-user"></i>42
+              </span>
+              <span class="label-followers">seguidores</span>
+            </a>
+          </li>
         </ul>
       </section>
       <section class="posts" id="grid-section-user-posts">
         <article class="card-post">
           <section>
-            <h2 class="your-posts">Tus Publicaciones</h2>
-            <h3 class="post-title">
-              ¿Validación rota?
-            </h3>
-            <h4 class="publication-date">Hace 2 horas</h4>
-            <p class="post-content">
-              ¿Qué opinan de usar una etiqueta &lt;a&gt; dentro del contenedor .terms-button para redirigir al usuario,
-              en lugar de un verdadero &lt;button type="submit"&gt; controlado por JavaScript para validar que el
-              checkbox esté efectivamente tildado?
-            </p>
-            <div class="see-more-container">
-              <button class="see-more-button">Ver más</button>
+            <div class="user-img-name-date">
+              <img
+                class="profile-avatar avatar-post"
+                src="images/avatar 1.jpg"
+                alt="foto de perfil de Eduardo Pérez"
+              />
+
+              <div class="post-user-info user-row">
+                <h3 class="user-name">Eduardo Pérez</h3>
+                <h4 class="publication-date">Hace 2 horas</h4>
+              </div>
             </div>
-            <div class="img-post-container">
-              <img class="img-post" alt="imagen relacionada al posteo" src="images/imagendeejemplo.webp" />
+
+            <div class="post-title">
+              <h2>¿Validación rota?</h2>
             </div>
-            
-            
+
+            <div class="post-text">
+              <div>
+                <p>
+                  ¿Qué opinan de usar una etiqueta &lt;a&gt; dentro del
+                  contenedor .terms-button para redirigir al usuario, en lugar
+                  de un verdadero &lt;button type="submit"&gt; controlado por
+                  JavaScript para validar que el checkbox esté efectivamente
+                  tildado?
+                </p>
+              </div>
+              <div class="see-more-container">
+                <button class="see-more-button">Ver más</button>
+              </div>
+              <div class="img-post-container">
+                <img
+                  class="img-post"
+                  alt="imagen de publicación"
+                  src="images/imagendeejemplo.webp"
+                />
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="reactions">
+              <button class="reaction-like">
+                <i class="fa-regular fa-thumbs-up"></i>
+                <p>5</p>
+              </button>
+
+              <div class="power-bar"></div>
+
+              <button class="reaction-dislike">
+                <i class="fa-regular fa-thumbs-down"></i>
+                <p>56</p>
+              </button>
+            </div>
+          </section>
+
+          <section>
+            <h3>Comentarios</h3>
+
+            <section class="comment-input">
+              <img
+                class="profile-avatar avatar-comment"
+                src="images/avatar 1.jpg"
+                alt="foto de perfil de Eduardo Pérez"
+              />
+              <div class="input-group">
+                <input type="text" placeholder="Escribe un comentario..." />
+                <button>
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </div>
+            </section>
+            <section class="comments">
+              <section class="card-comment">
+                <div class="user-img-name-date">
+                  <img
+                    class="profile-avatar avatar-comment"
+                    src="images/avatar 4.jpg"
+                    alt="foto de perfil de Elena Rostova"
+                  />
+
+                  <div class="user-row">
+                    <h4 class="user-name">Elena Rostova</h4>
+                    <h5 class="publication-date">Hace 1 hora</h5>
+                  </div>
+                </div>
+
+                <p class="text-comment">
+                  Desde la perspectiva del flujo de datos, delegar la navegación
+                  a una etiqueta &lt;a&gt; invalida la semántica del formulario.
+                  Al no procesar el evento submit, el control del checkbox queda
+                  sin efecto práctico, permitiendo derivar al usuario a
+                  register.html sin el consentimiento explícito de las
+                  políticas.
+                </p>
+              </section>
+
+              <section class="card-comment">
+                <div class="user-img-name-date">
+                  <img
+                    class="profile-avatar avatar-comment"
+                    src="images/avatar 3.jpg"
+                    alt="foto de perfil de Alejandro Gómez"
+                  />
+
+                  <div class="user-row">
+                    <h4 class="user-name">Alejandro Gómez</h4>
+                    <h5 class="publication-date">Hace 45 min</h5>
+                  </div>
+                </div>
+
+                <p class="text-comment">
+                  Lo ideal para resolver este fallo de lógica sería sustituir el
+                  hipervínculo por un &lt;button type="submit"&gt;.
+                  Adicionalmente, se debería enlazar el atributo disabled del
+                  botón al estado del checkbox mediante un event listener en
+                  JavaScript, garantizando que la acción solo se desbloquee tras
+                  la aceptación.
+                </p>
+              </section>
+
+              <section class="card-comment">
+                <div class="user-img-name-date">
+                  <img
+                    class="profile-avatar avatar-comment"
+                    src="images/avatar 5.jpg"
+                    alt="Foto de perfil de Gabriela Benítez"
+                  />
+
+                  <div class="user-row">
+                    <h4 class="user-name">Gabriela Benítez</h4>
+                    <h5 class="publication-date">Hace 10 min</h5>
+                  </div>
+                </div>
+
+                <p class="text-comment">
+                  Esto representa un problema crítico de UX y accesibilidad. Los
+                  lectores de pantalla interpretarán el elemento como un enlace
+                  de navegación estándar y no como un desencadenador de
+                  confirmación. Recomiendo unificar el comportamiento utilizando
+                  elementos semánticos de formulario y aplicando
+                  preventDefault() en la validación.
+                </p>
+              </section>
+            </section>
+          </section>
+        </article>
+        <article class="card-post">
+          <section>
+            <div class="user-img-name-date">
+              <img
+                class="profile-avatar avatar-post"
+                src="images/avatar 1.jpg"
+                alt="foto de perfil de Eduardo Pérez"
+              />
+
+              <div class="post-user-info user-row">
+                <h3 class="user-name">Eduardo Pérez</h3>
+                <h4 class="publication-date"> 30 de Junio</h4>
+              </div>
+            </div>
+
+            <div class="post-title">
+              <h2>Expresión regular para coincidir solo con una palabra y no con cero o dos palabras</h2>
+            </div>
+
+            <div class="post-text">
+              <div>
+                <p>
+                  Estoy intentando usar expresiones regulares para que coincidan con una sola palabra en una oración. Si no hay ninguna palabra o hay dos palabras, no debería haber coincidencia.
+                  Lo que tengo actualmente:
+                  <br>
+                  <br>
+                  /^I want to\\b.+\\bto\\b.+\\bat\\b.+!$/
+                  <br>
+                  <br>
+                  I want to __ to __ at __!
+                  <br>
+                  <br>
+                  Por lo tanto, la oración debe seguir el formato y tener exactamente 8 palabras:
+                  <br>
+                  <br>
+                  • I want to go to play at school! - Coincidencia<br>
+                  • I want to go to play at the park! - No hay coincidencia<br>
+                  • I want to run to the field at school! - No hay coincidencia<br>
+                  <br>
+                  Mi expresión regular casi funciona, excepto que si hay más de una palabra en el espacio, no falla.
+                  <br>
+                  <br>
+                  if (preg_match('/^I want to\\b\w+\\bto\\b\w+\\bat\\b\w+!$/', 'I want to go to play at the park!'))<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;echo "Valid";<br>
+                  else<br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;echo "Invalid";
+                </p>
+              </div>
+              <div class="see-more-container">
+                <button class="see-more-button">Ver más</button>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="reactions">
+              <button class="reaction-like">
+                <i class="fa-regular fa-thumbs-up"></i>
+                <p>12</p>
+              </button>
+
+              <div class="power-bar"></div>
+
+              <button class="reaction-dislike">
+                <i class="fa-regular fa-thumbs-down"></i>
+                <p>3</p>
+              </button>
+            </div>
+          </section>
+
+          <section>
+            <h3>Comentarios</h3>
+
+            <section class="comment-input">
+              <img
+                class="profile-avatar avatar-comment"
+                src="images/avatar 1.jpg"
+                alt="foto de perfil de Eduardo Pérez"
+              />
+              <div class="input-group">
+                <input type="text" placeholder="Escribe un comentario..." />
+                <button>
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </div>
+            </section>
+            <section class="comments">
+              <section class="card-comment">
+                <div class="user-img-name-date">
+                  <img
+                    class="profile-avatar avatar-comment"
+                    src="images/wordlds-best-boss.png"
+                    alt="foto de perfil de Great Scott"
+                  />
+
+                  <div class="user-row">
+                    <h4 class="user-name">GREAT SCOTT</h4>
+                    <h5 class="publication-date">30 de Junio</h5>
+                  </div>
+                </div>
+
+                <p class="text-comment">
+                  El patrón \b.+\bque has utilizado no es exactamente lo que buscas. Coincidirá con el límite de palabra (lo cual es bueno, ya que quieres palabras separadas), pero luego coincidirá con uno o más caracteres arbitrarios para satisfacer el patrón, por lo que puede interpretar texto como "as df", lo que provoca el problema que estás experimentando.<br><br>
+                  Para que coincida correctamente con una palabra, tu intuición era correcta al usar \blos límites de palabra. Pero deberías mejorar el patrón usando \S+esto: coincide con caracteres que no sean espacios (uno o más). Así, \b\S+\bahora coincidirá con el texto entre los límites de palabra, pero no contendrá un espacio, corrigiendo así tu patrón.<br><br>
+                  Finalmente llegamos a su patrón, ligeramente mejorado:<br><br>
+                  &nbsp;&nbsp;&nbsp;&nbsp;^I want to \b\S+\b to \b\S+\b at \b\S+!$
+                </p>
+              </section>
+
+              <section class="card-comment">
+                <div class="user-img-name-date">
+                  <img
+                    class="profile-avatar avatar-comment"
+                    src="images/Nerd-oldfag-by-Rones.png"
+                    alt="Foto de perfil de Diego Perretti"
+                  />
+
+                  <div class="user-row">
+                    <h4 class="user-name">Diego Perretti</h4>
+                    <h5 class="publication-date">1 de Julio</h5>
+                  </div>
+                </div>
+
+                <p class="text-comment">
+                  Reemplazar .+con \w+ que coincidirá con una palabra sin espacios.<br><br>
+                  Antes<br><br>
+                  /^I want to\\b.+\\bto\\b.+\\bat\\b.+!$/
+                </p>
+              </section>
+
+              <section class="card-comment">
+                <div class="user-img-name-date">
+                  <img
+                    class="profile-avatar avatar-comment"
+                    src="images/avatar 1.jpg"
+                    alt="foto de perfil de Eduardo Pérez"
+                  />
+
+                  <div class="user-row">
+                    <h4 class="user-name">Eduardo Pérez</h4>
+                    <h5 class="publication-date">1 de Julio</h5>
+                  </div>
+                </div>
+
+                <p class="text-comment">
+                  Las sugerencias me llevaron a donde quería. Finalmente llegué a la conclusión correcta con:<br><br>
+                  /^I want to ([^ ]+) to ([^ ]+) at ([^ ]+)!$/<br><br>
+                  ¡Muchas gracias!
+                </p>
+              </section>
+            </section>
           </section>
         </article>
       </section>
@@ -123,7 +422,6 @@
           </div>
         </article>
         -->
-
 
       <!--Article modal bootstrap-->
       <article
@@ -221,15 +519,24 @@
         </li>
 
         <li>
-          <button class="new-post" data-bs-toggle="modal"data-bs-target="#createPostModal">
+          <button
+            class="new-post"
+            data-bs-toggle="modal"
+            data-bs-target="#createPostModal"
+          >
             <i class="fa-solid fa-circle-plus"></i>
             <span class="navbar-text">Publicar</span>
           </button>
         </li>
         <li class="active">
           <a href="profile.html">
-            <img class="profile-avatar avatar-navbar" src="images/avatar 1.jpg" alt="foto de perfil de Eduardo Pérez"/>
-            <span class="navbar-text">Mi perfil</span></a>
+            <img
+              class="profile-avatar avatar-navbar"
+              src="images/avatar 1.jpg"
+              alt="foto de perfil de Eduardo Pérez"
+            />
+            <span class="navbar-text">Mi perfil</span></a
+          >
         </li>
         <li>
           <a href="">

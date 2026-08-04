@@ -529,6 +529,10 @@ a {
     gap: auto;   
 }
 
+#user-solid {
+    background-color: var(--cp-white);
+}
+
 .comment-input{
     display: flex;
     align-items: center;

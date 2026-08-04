@@ -251,7 +251,7 @@
 
               <div class="user-row">
                 <h4 class="user-name">Oh Llama</h4>
-                <h5 class="publication-date">Hace 2 minuts</h5>
+                <h5 class="publication-date">Hace 2 días</h5>
               </div>
             </div>
 
@@ -286,7 +286,7 @@
 
           <div class="post-user-info user-row">
             <h3 class="user-name">Javier Díaz</h3>
-            <h4 class="publication-date">Hace 3 horas</h4>
+            <h4 class="publication-date">Hace 7 días</h4>
           </div>
         </div>
 
@@ -345,7 +345,7 @@
 
               <div class="user-row">
                 <h4 class="user-name">Programarla</h4>
-                <h5 class="publication-date">Hace 30 min.</h5>
+                <h5 class="publication-date">29 de Julio</h5>
               </div>
             </div>
             <div class="text-comment">
@@ -389,7 +389,7 @@
 
       <div class="post-user-info user-row">
         <h3 class="user-name">Lucky Dog</h3>
-        <h4 class="publication-date">Hace 48 minutos</h4>
+        <h4 class="publication-date">23 de Julio</h4>
       </div>
     </div>
 
@@ -455,7 +455,7 @@
 
           <div class="user-row">
             <h4 class="user-name">Diego Perretti</h4>
-            <h5 class="publication-date">Hace 12 minutos</h5>
+            <h5 class="publication-date">23 de Julio</h5>
           </div>
         </div>
 
@@ -474,11 +474,11 @@
     <article class="card-post">
       <section>
         <div class="user-img-name-date">
-          <img class="profile-avatar avatar-post" src="images/user-solid.png" alt="foto de perfil de Llama que Llama" />
+          <img class="profile-avatar avatar-post" src="images/user-solid.png" id="user-solid" alt="foto de perfil de Llama que Llama" />
 
           <div class="post-user-info user-row">
             <h3 class="user-name">Llama que Llama</h3>
-            <h4 class="publication-date">Hace 1 hora</h4>
+            <h4 class="publication-date">19 de Julio</h4>
           </div>
         </div>
 
@@ -587,6 +587,144 @@
               Yo use los dos: Grid para armar el esqueleto de la página (arriba, abajo, costados) y Flexbox para
               organizar lo que va adentro de cada bloque.
               Son herramientas que se complementan, no tenés que elegir una sola. Cada una tiene su momento.
+            </p>
+          </section>
+        </section>
+      </section>
+    </article>
+
+    <article class="card-post">
+      <section>
+        <div class="user-img-name-date">
+          <img
+            class="profile-avatar avatar-post"
+            src="images/avatar 1.jpg"
+            alt="foto de perfil de Eduardo Pérez"
+          />
+          <div class="post-user-info user-row">
+            <h3 class="user-name">Eduardo Pérez</h3>
+            <h4 class="publication-date"> 30 de Junio</h4>
+          </div>
+        </div>
+        <div class="post-title">
+          <h2>Expresión regular para coincidir solo con una palabra y no con cero o dos palabras</h2>
+        </div>
+        <div class="post-text">
+          <div>
+            <p>
+              Estoy intentando usar expresiones regulares para que coincidan con una sola palabra en una oración. Si no hay ninguna palabra o hay dos palabras, no debería haber coincidencia.
+              Lo que tengo actualmente:
+              <br>
+              <br>
+              /^I want to\\b.+\\bto\\b.+\\bat\\b.+!$/
+              <br>
+              <br>
+              I want to __ to __ at __!
+              <br>
+              <br>
+              Por lo tanto, la oración debe seguir el formato y tener exactamente 8 palabras:
+              <br>
+              <br>
+              • I want to go to play at school! - Coincidencia<br>
+              • I want to go to play at the park! - No hay coincidencia<br>
+              • I want to run to the field at school! - No hay coincidencia<br>
+              <br>
+              Mi expresión regular casi funciona, excepto que si hay más de una palabra en el espacio, no falla.
+              <br>
+              <br>
+              if (preg_match('/^I want to\\b\w+\\bto\\b\w+\\bat\\b\w+!$/', 'I want to go to play at the park!'))<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;echo "Valid";<br>
+              else<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;echo "Invalid";
+            </p>
+          </div>
+          <div class="see-more-container">
+            <button class="see-more-button">Ver más</button>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="reactions">
+          <button class="reaction-like">
+            <i class="fa-regular fa-thumbs-up"></i>
+            <p>12</p>
+          </button>
+          <div class="power-bar"></div>
+          <button class="reaction-dislike">
+            <i class="fa-regular fa-thumbs-down"></i>
+            <p>3</p>
+          </button>
+        </div>
+      </section>
+      <section>
+        <h3>Comentarios</h3>
+        <section class="comment-input">
+          <img
+            class="profile-avatar avatar-comment"
+            src="images/avatar 1.jpg"
+            alt="foto de perfil de Eduardo Pérez"
+          />
+          <div class="input-group">
+            <input type="text" placeholder="Escribe un comentario..." />
+            <button>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </div>
+        </section>
+        <section class="comments">
+          <section class="card-comment">
+            <div class="user-img-name-date">
+              <img
+                class="profile-avatar avatar-comment"
+                src="images/wordlds-best-boss.png"
+                alt="foto de perfil de Great Scott"
+              />
+              <div class="user-row">
+                <h4 class="user-name">GREAT SCOTT</h4>
+                <h5 class="publication-date">30 de Junio</h5>
+              </div>
+            </div>
+            <p class="text-comment">
+              El patrón \b.+\bque has utilizado no es exactamente lo que buscas. Coincidirá con el límite de palabra (lo cual es bueno, ya que quieres palabras separadas), pero luego coincidirá con uno o más caracteres arbitrarios para satisfacer el patrón, por lo que puede interpretar texto como "as df", lo que provoca el problema que estás experimentando.<br><br>
+              Para que coincida correctamente con una palabra, tu intuición era correcta al usar \blos límites de palabra. Pero deberías mejorar el patrón usando \S+esto: coincide con caracteres que no sean espacios (uno o más). Así, \b\S+\bahora coincidirá con el texto entre los límites de palabra, pero no contendrá un espacio, corrigiendo así tu patrón.<br><br>
+              Finalmente llegamos a su patrón, ligeramente mejorado:<br><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;^I want to \b\S+\b to \b\S+\b at \b\S+!$
+            </p>
+          </section>
+          <section class="card-comment">
+            <div class="user-img-name-date">
+              <img
+                class="profile-avatar avatar-comment"
+                src="images/Nerd-oldfag-by-Rones.png"
+                alt="Foto de perfil de Diego Perretti"
+              />
+              <div class="user-row">
+                <h4 class="user-name">Diego Perretti</h4>
+                <h5 class="publication-date">1 de Julio</h5>
+              </div>
+            </div>
+            <p class="text-comment">
+              Reemplazar .+con \w+ que coincidirá con una palabra sin espacios.<br><br>
+              Antes<br><br>
+              /^I want to\\b.+\\bto\\b.+\\bat\\b.+!$/
+            </p>
+          </section>
+          <section class="card-comment">
+            <div class="user-img-name-date">
+              <img
+                class="profile-avatar avatar-comment"
+                src="images/avatar 1.jpg"
+                alt="foto de perfil de Eduardo Pérez"
+              />
+              <div class="user-row">
+                <h4 class="user-name">Eduardo Pérez</h4>
+                <h5 class="publication-date">1 de Julio</h5>
+              </div>
+            </div>
+            <p class="text-comment">
+              Las sugerencias me llevaron a donde quería. Finalmente llegué a la conclusión correcta con:<br><br>
+              /^I want to ([^ ]+) to ([^ ]+) at ([^ ]+)!$/<br><br>
+              ¡Muchas gracias!
             </p>
           </section>
         </section>
