@@ -209,6 +209,10 @@
               pensando nombres de clases. ¿Alguien más programa así para ser más eficiente?
             </p>
           </div>
+          <!-- Agregado para mantener coherencia con las otras publicaciones -->
+          <div class="see-more-container">
+            <button class="see-more-button">Ver más</button>
+          </div>
         </div>
       </section>
 
@@ -252,50 +256,32 @@
                 <h5 class="publication-date">Hace 30 min.</h5>
               </div>
             </div>
-
-            <p class="text-comment">
             <div class="text-comment">
               <p>
                 Eso es un grave antipatrón de desarrollo web. Estás acoplando directamente la estructura del documento
-                con su
-                presentación visual, lo que rompe por completo el principio de separación de responsabilidades (SoC). Si
-                mañana
-                necesitas cambiar el color principal de tu marca, el tamaño de la tipografía o el espaciado global, vas
-                a tener
-                que editar tu código etiqueta por etiqueta en cientos de líneas HTML en vez de actualizar una sola regla
-                centralizada
-                en tu hoja de estilos.
+                con su presentación visual, lo que rompe por completo el principio de separación de responsabilidades.
+                Si
+                mañana necesitas cambiar el color principal de tu marca, el tamaño de la tipografía o el espaciado
+                global, vas
+                a tener que editar tu código etiqueta por etiqueta en cientos de líneas HTML en vez de actualizar una
+                sola regla
+                centralizada en tu hoja de estilos.
               </p>
 
               <p>
                 Además del inevitable problema de mantenimiento a mediano y largo plazo, los estilos inline sufren un
-                grave
-                conflicto de especificidad en CSS. Tienen el nivel de prioridad más alto, superando a las clases y a los
-                IDs (solo por
-                debajo del uso de !important). Esto significa que te va a costar muchísimo sobrescribir cualquier
-                propiedad
-                después o aplicar Media Queries para lograr que tu sitio web sea responsivo y se adapte a dispositivos
-                móviles.
+                grave conflicto de especificidad en CSS. Tienen el nivel de prioridad más alto, superando a las clases y a los
+                IDs (solo por debajo del uso de !important). Esto significa que te va a costar muchísimo sobrescribir
+                cualquier propiedad después o aplicar Media Queries para lograr que tu sitio web sea responsivo y se adapte a
+                dispositivos móviles.
               </p>
 
               <p>
-                Tampoco podemos olvidar el impacto directo en el rendimiento y en la velocidad de carga (Web Vitals).
-                Los archivos
-                CSS externos (.css) son almacenados automáticamente en la caché del navegador del usuario tras la
-                primera visita,
-                por lo que no necesitan descargarse nuevamente en cada navegación. Al incrustar todas las reglas de
-                estilo adentro
-                de cada etiqueta del HTML, aumentas innecesariamente el peso del documento en cada petición HTTP,
-                consumiendo más
-                ancho de banda y ralentizando el tiempo de renderizado inicial.
-              </p>
-
-              <p>
-                En proyectos modernos, si buscas agilizar tu flujo de trabajo sin perder las ventajas de un sistema
-                mantenible,
-                lo recomendable es utilizar metodologías como BEM o frameworks basados en clases utilitarias como
-                Tailwind CSS,
-                pero nunca depender exclusivamente del atributo style="..." en tu marcado.
+                Tampoco podemos olvidar el impacto directo en el rendimiento y en la velocidad de carga.
+                Los archivos CSS externos son almacenados automáticamente en la caché del navegador del usuario
+                tras la primera visita, por lo que no necesitan descargarse nuevamente en cada navegación. Al incrustar
+                todas las reglas de estilo adentro de cada etiqueta del HTML, aumentas innecesariamente el peso del documento
+                en cada petición HTTP, consumiendo más ancho de banda y ralentizando el tiempo de renderizado inicial.
               </p>
             </div>
           </section>
