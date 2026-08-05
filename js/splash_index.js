@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const splash = document.getElementById("splash-screen");
     const login = document.getElementById("login-screen");
     const loginForm = document.getElementById('loginForm');
-    const passIcon = document.querySelector(".conpila_password-icon");
+    const passIcons = document.querySelectorAll(".conpila_password-icon");
 
     // Función auxiliar para pausar la ejecución cronológicamente
     const delay = (ms) => new Promise(resolve => setTimeout(resolve, ms));
@@ -33,22 +33,32 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // Funcionalidad para Alternar Mostrar/Ocultar Contraseña
-    if (passIcon) {
-        passIcon.addEventListener("click", function() {
-            // Encuentra el input que está en el mismo grupo de contraseña
-            const container = this.closest(".conpila_password-container");
-            const input = container ? container.querySelector("input") : null;
-            
-            if (input) {
-                const isPassword = input.type === "password";
-                input.type = isPassword ? "text" : "password";
-                
-                // Intercambiar clases de FontAwesome para el diseño del ojo
-                this.classList.toggle("fa-regular", !isPassword);
-                this.classList.toggle("fa-solid", isPassword);
-            }
-        });
-    }
+    // if (passIcon) {
+    //    passIcon.addEventListener("click", function() {
+    //        // Encuentra el input que está en el mismo grupo de contraseña
+    //        const container = this.closest(".conpila_password-container");
+    //        const input = container ? container.querySelector("input") : null;
+    //        
+    //        if (input) {
+    //            const isPassword = input.type === "password";
+    //            input.type = isPassword ? "text" : "password";
+    //            
+    //            // Intercambiar clases de FontAwesome para el diseño del ojo
+    //            this.classList.toggle("fa-regular", !isPassword);
+    //            this.classList.toggle("fa-solid", isPassword);
+    //        }
+    //    });
+    // }
+    passIcons.forEach((passIcon) => {
+    passIcon.addEventListener("click", function () {
+        const container = this.closest(".conpila_password-container");
+        const input = container.querySelector("input");
+
+        const isPassword = input.type === "password";
+
+        input.type = isPassword ? "text" : "password";
+    });
+});
 
     // Control de envío del formulario
     if (loginForm) {
