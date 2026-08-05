@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (splash && login) {
         (async () => {
             // 1. Mostrar el splash screen durante 4 segundos
-            await delay(4000); 
+            await delay(1000); 
             
             // 2. Transición de salida para desvanecer el splash
             splash.style.transition = "opacity 0.6s ease";
@@ -69,3 +69,4 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 });
+ 
