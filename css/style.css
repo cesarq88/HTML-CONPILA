@@ -529,7 +529,7 @@ a {
     gap: auto;   
 }
 
-#user-solid {
+.user-solid {
     background-color: var(--cp-white);
 }
 
